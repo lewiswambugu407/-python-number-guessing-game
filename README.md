@@ -1,5 +1,5 @@
 A simple number guessing game built with Python. Try to guess the randomly chosen number, and the game will tell you whether your guess is too high or too low.
-Features
+Feature
 - Random number generation
 - Hints after each guess
 - Tracks the number of attempts
