@@ -1,7 +1,7 @@
 A simple number guessing game built with Python. Try to guess the randomly chosen number, and the game will tell you whether your guess is too high or too low.
 Feature
 - Random number generation
-- Hints after each gues
+- Hints after each gue
 - Tracks the number of attempts
 - Option to play again
 Built With
