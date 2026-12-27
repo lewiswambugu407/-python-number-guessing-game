@@ -5,7 +5,7 @@ Feature
 - Tracks the number of attempts
 - Option to play again
 Built With
-- Pytho
+- Python
 Getting Started
 1. Install Python 3 I
 2. Save the game file as number_guessing_game.py
