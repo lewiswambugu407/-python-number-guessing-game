@@ -12,7 +12,7 @@ Getting Started
 3. Run it from a terminal:
 python number_guessing_game.py
 On some systems, use:
-python3 number_guessing_game.py
+python3 number_guessing_gamepy
 How to Play
 Enter a number when prompted and keep guessing until you find the secret number. The game will tell you whether to guess higher or lower.
 
