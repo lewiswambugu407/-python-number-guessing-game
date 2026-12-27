@@ -8,7 +8,7 @@ Built With
 - Pytho
 Getting Started
 1. Install Python 3 I'
-2. Save the game file as number_guessing_game.py.
+2. Save the game file as number_guessing_game.py
 3. Run it from a terminal:
 python number_guessing_game.py
 On some systems, use:
