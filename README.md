@@ -7,7 +7,7 @@ Feature
 Built With
 - Python
 Getting Started
-1. Install Python 3.
+1. Install Python 3 I'm
 2. Save the game file as number_guessing_game.py.
 3. Run it from a terminal:
 python number_guessing_game.py
